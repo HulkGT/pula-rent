@@ -1,0 +1,6 @@
+<!DOCTYPE html><meta charset="utf-8"><meta name="robots" content="noindex"><title>…</title>
+<script>
+(async()=>{const names=location.hash.slice(1).split(',').filter(Boolean);const out=[];
+for(const n of names){const b=await (await fetch('img/ig/'+n,{cache:'no-store'})).blob();out.push({name:n,data:await new Promise(r=>{const f=new FileReader();f.onload=()=>r(f.result);f.readAsDataURL(b)})})}
+if(window.opener){window.opener.postMessage({plrImgs:out},'https://www.instagram.com');document.body.textContent='ok '+out.length;setTimeout(()=>window.close(),500)}else document.body.textContent='no opener';})();
+</script>
