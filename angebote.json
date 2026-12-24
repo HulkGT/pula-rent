@@ -1,0 +1,221 @@
+{
+ "hinweis": "Diese Datei schreibt der Pula-Editor (Ordner editor). Die Angebote auf index.html entstehen daraus.",
+ "format": 1,
+ "stand": "2026-12-23T18:31:00+01:00",
+ "angebote": [
+  {
+   "id": "wohnung-95",
+   "art": "wohnung",
+   "frei": true,
+   "ab": "",
+   "preis": 1000,
+   "dazu": "strom",
+   "qm": 95,
+   "ca": false,
+   "zimmer": 2,
+   "monate": 12,
+   "rabatt": true,
+   "parken": "hof",
+   "titel": {
+    "de": "95-m²-Wohnung mit 2 Schlafzimmern und großem Balkon",
+    "hr": "Stan 95 m² s dvije spavaće sobe i velikim balkonom",
+    "en": "95 m² apartment with 2 bedrooms and a large balcony"
+   },
+   "punkte": [
+    {
+     "de": "1. Stock, Wohnzimmer, 2 Schlafzimmer, Küche mit Essplatz",
+     "hr": "1. kat, dnevni boravak, 2 spavaće sobe, kuhinja s blagovaonicom",
+     "en": "1st floor, living room, 2 bedrooms, kitchen with dining area"
+    },
+    {
+     "de": "Parkettboden",
+     "hr": "Parket",
+     "en": "Parquet flooring"
+    },
+    {
+     "de": "Bad mit Duschkabine, Waschmaschine in separatem Raum",
+     "hr": "Kupaonica s tuš kabinom, perilica rublja u zasebnom prostoru",
+     "en": "Bathroom with shower cabin, washing machine in a separate room"
+    },
+    {
+     "de": "Großer Balkon mit Blick über Pula",
+     "hr": "Veliki balkon s pogledom na Pulu",
+     "en": "Large balcony overlooking Pula"
+    },
+    {
+     "de": "Eigener Parkplatz im Hof hinter elektrischem Tor",
+     "hr": "Vlastito parkirno mjesto u dvorištu iza električne kapije",
+     "en": "Private parking space in the courtyard behind an electric gate"
+    },
+    {
+     "de": "Eigener Eingang, Haus mit Videoüberwachung",
+     "hr": "Vlastiti ulaz, kuća pod videonadzorom",
+     "en": "Separate entrance, house with CCTV"
+    },
+    {
+     "de": "Energieklasse A",
+     "hr": "Energetski razred A",
+     "en": "Energy class A"
+    },
+    {
+     "de": "Treppe und Türen aus slawonischer Eiche, italienische und spanische Fliesen",
+     "hr": "Stubište i vrata od slavonskog hrasta, talijanske i španjolske pločice",
+     "en": "Slavonian oak stairs and doors, Italian and Spanish tiles"
+    }
+   ],
+   "fotos": [
+    "img/w1.jpg",
+    "img/w2.jpg",
+    "img/w3.jpg",
+    "img/w4.jpg",
+    "img/w5.jpg",
+    "img/w6.jpg",
+    "img/w7.jpg",
+    "img/w8.jpg",
+    "img/w9.jpg",
+    "img/w10.jpg",
+    "img/w11.jpg",
+    "img/w12.jpg",
+    "img/w13.jpg",
+    "img/w14.jpg"
+   ]
+  },
+  {
+   "id": "parkplatz",
+   "art": "parkplatz",
+   "frei": true,
+   "ab": "sofort",
+   "preis": 150,
+   "dazu": "nur",
+   "qm": null,
+   "ca": false,
+   "zimmer": 0,
+   "monate": 0,
+   "rabatt": false,
+   "parken": "",
+   "titel": {
+    "de": "Parkplatz im geschlossenen Hof",
+    "hr": "Parkirno mjesto u zatvorenom dvorištu",
+    "en": "Parking space in a closed courtyard"
+   },
+   "punkte": [
+    {
+     "de": "Stellplatz im Hof des Hauses Benčićeva 36",
+     "hr": "Parkirno mjesto u dvorištu kuće Benčićeva 36",
+     "en": "Parking space in the courtyard of Benčićeva 36"
+    },
+    {
+     "de": "Hof komplett geschlossen, elektrisches Tor",
+     "hr": "Dvorište potpuno zatvoreno, električna kapija",
+     "en": "Fully enclosed courtyard, electric gate"
+    },
+    {
+     "de": "Videoüberwachung",
+     "hr": "Videonadzor",
+     "en": "CCTV"
+    },
+    {
+     "de": "Nähe Kaufland, 6 km zum Flughafen",
+     "hr": "Blizu Kauflanda, 6 km do zračne luke",
+     "en": "Near Kaufland, 6 km to the airport"
+    }
+   ],
+   "fotos": [
+    "img/p1.jpg",
+    "img/p2.jpg"
+   ]
+  },
+  {
+   "id": "abstellraum",
+   "art": "abstellraum",
+   "frei": true,
+   "ab": "",
+   "preis": 150,
+   "dazu": "nur",
+   "qm": 12,
+   "ca": true,
+   "zimmer": 0,
+   "monate": 0,
+   "rabatt": false,
+   "parken": "",
+   "titel": {
+    "de": "Abstellraum, trocken und sauber",
+    "hr": "Spremište, suho i čisto",
+    "en": "Storage room, dry and clean"
+   },
+   "punkte": [
+    {
+     "de": "Ca. 12 m², trocken und sauber",
+     "hr": "Cca 12 m², suho i čisto",
+     "en": "Approx. 12 m², dry and clean"
+    },
+    {
+     "de": "Zugang über den geschlossenen Hof mit elektrischem Tor",
+     "hr": "Ulaz iz zatvorenog dvorišta s električnom kapijom",
+     "en": "Access via the closed courtyard with electric gate"
+    },
+    {
+     "de": "Videoüberwachung",
+     "hr": "Videonadzor",
+     "en": "CCTV"
+    },
+    {
+     "de": "Für Möbel, Werkzeug, Fahrräder oder Saisonausrüstung",
+     "hr": "Za namještaj, alat, bicikle ili sezonsku opremu",
+     "en": "For furniture, tools, bikes or seasonal equipment"
+    }
+   ],
+   "fotos": [
+    "img/a1.jpg",
+    "img/a2.jpg"
+   ]
+  },
+  {
+   "id": "apartment-20",
+   "art": "apartment",
+   "frei": false,
+   "ab": "sofort",
+   "preis": 450,
+   "dazu": "inkl",
+   "qm": 20,
+   "ca": false,
+   "zimmer": 0,
+   "monate": 0,
+   "rabatt": false,
+   "parken": "nein",
+   "titel": {
+    "de": "Möbliertes 20-m²-Apartment, renoviert 2023",
+    "hr": "Namješten apartman 20 m², uređen 2023.",
+    "en": "Furnished 20 m² studio, renovated in 2023"
+   },
+   "punkte": [
+    {
+     "de": "Komplett möbliert, Schlaf- und Wohnbereich",
+     "hr": "Potpuno namješten, spavaći i dnevni dio",
+     "en": "Fully furnished, sleeping and living area"
+    },
+    {
+     "de": "Küche, Bad mit Dusche",
+     "hr": "Kuhinja, kupaonica s tušem",
+     "en": "Kitchen, bathroom with shower"
+    },
+    {
+     "de": "Terrasse, Waschmaschine, TV und Internet",
+     "hr": "Terasa, perilica rublja, TV i internet",
+     "en": "Terrace, washing machine, TV and internet"
+    },
+    {
+     "de": "Eigener Eingang, Energieklasse B",
+     "hr": "Vlastiti ulaz, energetski razred B",
+     "en": "Separate entrance, energy class B"
+    }
+   ],
+   "fotos": [
+    "img/s1.jpg",
+    "img/s2.jpg",
+    "img/s3.jpg",
+    "img/s4.jpg"
+   ]
+  }
+ ]
+}

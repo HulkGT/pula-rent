@@ -1,0 +1,34 @@
+PULA EDITOR
+===========
+Ändert die Angebote auf https://pula.cleardesk-service.de
+Aufruf: https://pula.cleardesk-service.de/editor/
+
+WIE ES ZUSAMMENHÄNGT
+angebote.json            Alle Angebote mit Zahlen, Texten (de, hr, en) und Fotos. Das ist die Quelle.
+index.html               Normale Seite. Nur die Teile zwischen
+                         <!-- EDITOR NAME ANFANG --> und <!-- EDITOR NAME ENDE -->
+                         entstehen aus angebote.json (KOPF, KNOPF, ANGEBOTE, FRAGEN).
+                         Dort nichts von Hand ändern, der Editor überschreibt es.
+                         Alles andere auf der Seite darf man frei ändern.
+parkplatz-abstellraum.html  Seite für geteilte Links, schreibt der Editor ebenfalls.
+seite.js                 Sprachumschaltung und Fotogalerie der Webseite.
+img/angebote/            Fotos, die über den Editor dazukamen.
+
+DATEIEN IM ORDNER editor
+texte.js                 Alle automatischen Sätze und die Bausteine für die Ausstattung, je de/hr/en.
+seite-bauen.js           Baut aus den Angeboten das HTML.
+github.js                Lesen und Speichern über die GitHub-Schnittstelle.
+speicher.js              Angefangene Änderungen und neue Fotos auf dem Gerät.
+probe.js                 Übungsmodus ohne Wirkung auf die Webseite.
+editor.js, editor.css    Oberfläche.
+Kein Bauschritt, keine fremden Bibliotheken. Dateien ändern, hochladen, fertig.
+
+SCHLÜSSEL
+Zum Speichern braucht jedes Gerät einmal einen GitHub-Schlüssel (Fine-grained token)
+nur für das Projekt pula-rent mit dem Recht Contents: Read and write.
+Der Editor führt beim ersten "Online stellen" durch die Schritte.
+Gerät verloren: https://github.com/settings/personal-access-tokens und den Schlüssel dort löschen.
+
+OHNE EDITOR
+Notfalls angebote.json bei GitHub mit dem Stift ändern. Die Webseite zeigt es erst,
+wenn danach einmal im Editor etwas online gestellt wird, weil dabei index.html neu entsteht.

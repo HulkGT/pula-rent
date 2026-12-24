@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="de" data-basis="../" data-vorlage="index.html">
+<head>
+<meta charset="utf-8">
+<title>Pula Editor</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0f1c2e">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; font-src 'self'; connect-src 'self' https://api.github.com; manifest-src 'self'; frame-src 'self'; base-uri 'self'; form-action 'none'">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="editor.css">
+</head>
+<body>
+<header class="kopf">
+  <h1><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M4 20 L20 6 L36 20"/></svg>Pula Editor</h1>
+  <button type="button" class="kopfknopf nur-breit" id="k-versionen">Frühere Versionen</button>
+  <button type="button" class="kopfknopf rund" id="k-menue" aria-label="Menü"></button>
+</header>
+<p class="band" id="band" hidden></p>
+<div class="buehne">
+  <div class="spalte">
+    <main id="arbeit"><p class="laden">Angebote werden geladen …</p></main>
+    <footer class="leiste" id="leiste" hidden></footer>
+  </div>
+  <aside class="vorschau" id="vorschau" aria-label="Vorschau der Webseite">
+    <div class="v-kopf">
+      <button type="button" class="knopf still nur-schmal" id="v-zu">Zurück</button>
+      <div class="wahl" id="v-sprache" role="group" aria-label="Sprache der Vorschau"></div>
+      <div class="wahl" id="v-breite" role="group" aria-label="Gerät der Vorschau"></div>
+    </div>
+    <p class="v-hinweis" id="v-hinweis" hidden></p>
+    <div class="v-rahmen" id="v-rahmen"><iframe id="v-seite" title="Vorschau der Webseite"></iframe></div>
+  </aside>
+</div>
+<div class="meldung" id="meldung" role="status" aria-live="polite" hidden></div>
+<noscript>Der Editor braucht JavaScript.</noscript>
+<script type="module" src="editor.js"></script>
+</body>
+</html>
