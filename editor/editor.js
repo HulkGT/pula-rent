@@ -477,7 +477,7 @@ async function fotosDazu(id, dateien) {
 
 // ---------- Vorschau ----------
 let vorschauUhr;
-const rahmen = $('v-seite'), breitGenug = matchMedia('(min-width:1040px)');
+const rahmen = $('v-seite'), breitGenug = matchMedia('(min-width:900px)');
 const vorschauOffen = () => breitGenug.matches || $('vorschau').classList.contains('zeigt');
 function vorschauHtml() {
   return seiteBauen(Z.vorlage, Z.entwurf, { foto: p => lokal.get(p) || p })
