@@ -1,7 +1,7 @@
 {
  "hinweis": "Diese Datei schreibt der Pula-Editor (Ordner editor). Die Angebote auf index.html entstehen daraus.",
  "format": 1,
- "stand": "2026-12-25T06:23:31.770Z",
+ "stand": "2026-12-25T06:25:37.809Z",
  "angebote": [
   {
    "id": "wohnung-95",
@@ -83,7 +83,7 @@
   {
    "id": "parkplatz",
    "art": "parkplatz",
-   "frei": false,
+   "frei": true,
    "ab": "sofort",
    "preis": 150,
    "dazu": "nur",
